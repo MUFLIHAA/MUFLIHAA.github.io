@@ -2,6 +2,8 @@
 
 My personal portfolio. I'm a Senior Java Full-Stack Developer in Dubai, working toward AI integration with Java and Forward Deployed Engineering.
 
+Website: <https://muflihaa.github.io> (works after the first publish)
+
 ## What's on the site
 
 A single page with these sections:
@@ -27,8 +29,6 @@ Plain HTML, CSS and JavaScript. There is nothing to install or build. Fonts are 
 | `styles.css` | Colours, spacing and phone layout |
 | `script.js` | The light/dark mode switch |
 | `assets/` | The icon and the CV |
-| `vercel.json` | Security settings, and asks search engines not to list the site |
-| `.vercelignore` | Files that Vercel leaves off the website |
 | `.gitignore` | Files that Git leaves out |
 
 ## Run it on your computer
@@ -95,23 +95,22 @@ Keep that exact file name. Git ignores every other PDF, so that a private docume
 
 Edit the values at the top of `styles.css`. Light and dark mode each have their own set.
 
-## Publish with a private repository and Vercel
+## Publish with GitHub Pages
 
-The code stays in a private GitHub repository. The website and the CV can still be seen by anyone who has the address.
+On a free GitHub account the repository must be **public**, so anyone can read the files and their history. Turn on two-factor authentication for the account.
 
 First time only:
 
-1. On GitHub, create an empty **private** repository named `portfolio`. Don't add a README or other files there.
+1. On GitHub, create an empty **public** repository named `MUFLIHAA.github.io`. Don't add a README or other files there.
 2. In this folder, run these commands one at a time:
 
 ```powershell
-git remote add origin https://github.com/MUFLIHAA/portfolio.git
+git remote add origin https://github.com/MUFLIHAA/MUFLIHAA.github.io.git
 git push -u origin main
 ```
 
-3. Sign in at <https://vercel.com> with GitHub. Choose the free Hobby plan.
-4. Add a new project and import `portfolio`. Give Vercel access to this repository only.
-5. Set the framework preset to **Other**, leave the build settings empty and deploy.
+3. In the repository, open **Settings**, then **Pages**. Choose **Deploy from a branch**, then `main` and `/ (root)`.
+4. On the same page, check that **Enforce HTTPS** is on.
 
 For later updates:
 
@@ -122,15 +121,15 @@ git commit -m "Describe what changed"
 git push
 ```
 
-Vercel updates the website after each push.
+The website updates a few minutes after each push.
 
 ### Search engines
 
-The site asks search engines not to list it. To allow listing later, delete the `robots` line in `index.html` and the `X-Robots-Tag` line in `vercel.json`.
+The home page asks search engines not to list it. This doesn't cover the repository or the CV file. To allow listing of the page later, delete the `robots` line in `index.html`.
 
 ### Adding something from another website
 
-The security settings only allow files from this site and Google Fonts. If you add an image, video or script from elsewhere, add that address to `Content-Security-Policy` in `vercel.json`.
+The security rule only allows files from this site and Google Fonts. If you add an image, video or script from elsewhere, add that address to the `Content-Security-Policy` line near the top of `index.html`.
 
 ## Before every publish
 

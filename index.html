@@ -3,10 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Security rule: the page may only load files from this site and Google Fonts -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Mufliha Ayakkodan | Senior Java Full-Stack Developer</title>
   <meta name="description" content="Mufliha Ayakkodan, Senior Java Full-Stack Developer in Dubai, with experience in banking, FinTech and capital markets.">
 
-  <!-- Asks search engines not to list this site. Delete this line (and X-Robots-Tag in vercel.json) to allow it -->
+  <!-- Asks search engines not to list this page. Delete this line to allow it -->
   <meta name="robots" content="noindex">
 
   <!-- Used for the preview card when the website link is shared -->
