@@ -173,7 +173,13 @@ h1 { font-size: clamp(36px, 7vw, 60px); line-height: 1.08; }
   font-weight: 500;
   font-size: clamp(20px, 3vw, 26px);
   line-height: 1.35;
+  text-wrap: balance; /* avoids one word alone on the last line */
 }
+
+/* The line under the headline; the years of experience stand out */
+.experience { max-width: 580px; font-weight: 500; }
+
+.experience strong { color: var(--accent); font-weight: 700; }
 
 .intro { max-width: 580px; }
 
