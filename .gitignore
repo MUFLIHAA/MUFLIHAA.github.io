@@ -1,9 +1,9 @@
 # Files Git should leave out of the repository
 
-# PDFs are blocked so a CV with private details is not uploaded by mistake.
-# When the public CV is cleared, add this line under *.pdf:
-# !assets/Mufliha_Ayakkodan_CV.pdf
+# PDFs are blocked so a private document is not uploaded by mistake.
+# The line starting with ! allows only the public CV.
 *.pdf
+!assets/Mufliha_Ayakkodan_CV.pdf
 
 # Settings for tools on this computer
 .claude/

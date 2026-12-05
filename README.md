@@ -89,11 +89,7 @@ In the Projects section, copy one `<article>` and change the text:
 
 Save the new PDF as `assets/Mufliha_Ayakkodan_CV.pdf`, replacing the old one.
 
-Git ignores PDF files so that a private document isn't uploaded by mistake. Once the CV is ready to be public, add this line to `.gitignore`, below `*.pdf`:
-
-```
-!assets/Mufliha_Ayakkodan_CV.pdf
-```
+Keep that exact file name. Git ignores every other PDF, so that a private document isn't uploaded by mistake. Check the new CV for a phone number or private details before you commit it.
 
 ### Change a colour
 
@@ -102,8 +98,6 @@ Edit the values at the top of `styles.css`. Light and dark mode each have their 
 ## Publish with a private repository and Vercel
 
 The code stays in a private GitHub repository. The website and the CV can still be seen by anyone who has the address.
-
-Before the first deploy, include the CV (see "Update the CV"). Without it, the Download CV button won't work online.
 
 First time only:
 
@@ -141,5 +135,5 @@ The security settings only allow files from this site and Google Fonts. If you a
 ## Before every publish
 
 - Check the list from `git status`.
-- Don't upload phone numbers, passwords, keys, or employer or customer information.
+- Don't upload phone numbers, passwords, keys, or private employer or customer information.
 - Anything committed stays in the repository history, even if the file is deleted later.
